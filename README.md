@@ -1,4 +1,6 @@
-# Análise Preditiva de Energia e Estabilidade de Redes com Machine Learning
+# Energy Forecasting & Grid Stability — Machine Learning
+
+> Academic team project · Regression, classification, model evaluation and energy data.
 
 ## 📝 Descrição
 
